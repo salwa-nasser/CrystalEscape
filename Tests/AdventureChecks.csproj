@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <StartupObject>AdventureChecks</StartupObject>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="RouteChecks.cs;Isolated/FlowChecks.cs;Runner.cs" />
+    <Compile Include="../Assets/Editor/AdventureMaps.cs" />
+    <Compile Include="../Assets/Scripts/CourseRules.cs;../Assets/Scripts/GameManager.cs;../Assets/Scripts/Adventure.cs;../Assets/Scripts/CrystalManager.cs;../Assets/Scripts/PortalController.cs;../Assets/Scripts/PauseMenu.cs;../Assets/Scripts/MenuController.cs" />
+  </ItemGroup>
+</Project>
